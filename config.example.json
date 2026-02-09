@@ -1,0 +1,5 @@
+{
+  "twitch_stream_key": "live_xxxxxxxxx",
+  "videos_dir": "videos",
+  "twitch_ingest": "rtmp://live.twitch.tv/app"
+}
